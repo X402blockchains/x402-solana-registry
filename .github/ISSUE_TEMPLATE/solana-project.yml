@@ -1,0 +1,139 @@
+name: Apply for a Solana listing
+description: Solana-only applications for projects, apps, APIs, AI agents and facilitators.
+title: "[Solana listing] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Apply for the Solana scope of your project. For other networks use https://github.com/X402blockchains/x402-registry.
+        This is a public application. Do not post secrets, usable payment signatures, private customer data or private contact details.
+        Applications require review. Submission does not automatically publish a listing or approve a token or security claim.
+  - type: input
+    id: project-name
+    attributes:
+      label: Project name
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Project category
+      options:
+        - App or platform
+        - API or MCP server
+        - AI agent
+        - Developer tool or infrastructure
+        - Token project
+        - Payment facilitator
+        - Other Solana project (explain below)
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What does the project do on Solana?
+      description: Give a short factual description and explain the actual Solana integration. Identify planned functionality separately.
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Solana environment being submitted
+      options:
+        - Mainnet production
+        - Devnet development or demo
+        - Testnet development or demo
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Official HTTPS website
+      placeholder: https://your-project.example
+    validations:
+      required: true
+  - type: input
+    id: logo
+    attributes:
+      label: Official logo image URL
+      description: Link a public HTTPS image that you have permission to use. Explain any pending branding in Additional information.
+    validations:
+      required: true
+  - type: input
+    id: documentation
+    attributes:
+      label: Documentation or getting-started URL
+    validations:
+      required: true
+  - type: input
+    id: support
+    attributes:
+      label: Public support URL
+      description: Public support page, GitHub issues, Discord or Telegram. Do not post a private contact address.
+    validations:
+      required: true
+  - type: textarea
+    id: ownership
+    attributes:
+      label: Proof that you represent the project
+      description: Link an official website, project repository or announcement that connects the submitting account to the project.
+    validations:
+      required: true
+  - type: textarea
+    id: solana-addresses
+    attributes:
+      label: Solana program IDs, token mints and public address roles
+      description: Identify each relevant address and environment. Distinguish seller recipients from facilitator signers/fee payers. Write Not applicable and explain if no address applies.
+    validations:
+      required: true
+  - type: textarea
+    id: payments
+    attributes:
+      label: Payments and settlement evidence, if applicable
+      description: |
+        If payments are not part of the product, write Not applicable.
+        Otherwise provide paid URL and HTTP method, price, protocol/version/scheme, Solana cluster/chain identifier, token mint and decimals, seller recipient and actual facilitator.
+        Link a successful transaction/signature for the submitted environment, matching redacted delivered result and decoded receipt/correlation. State whether it is an operator test, third-party verifier or customer example; do not infer customer identity from a wallet.
+        If no successful settlement exists, say so explicitly. Keep the application accurately marked as development/unverified.
+    validations:
+      required: true
+  - type: textarea
+    id: buyer-recovery
+    attributes:
+      label: Payment instructions and recovery, if applicable
+      description: Link buyer instructions for payment/receipt headers, uncertain settlement and lost paid results. Explain authentication, retention and refund/recovery limits. Write Not applicable if the product does not accept payments.
+    validations:
+      required: true
+  - type: textarea
+    id: facilitator
+    attributes:
+      label: Facilitator applicants only
+      description: Provide public supported/verify/settle URLs, request/response documentation, authentication and fees, Solana versions/schemes, token mints/decimals and public signer/fee-payer/router addresses. Keep merchant recipients separate. Others may leave blank.
+  - type: textarea
+    id: public-activity
+    attributes:
+      label: Public explorer, x402scan and activity links
+      description: Optional supporting links. State the network, UTC period, source and measurement definition for any figures. Do not count the same shared-wallet activity as separate project usage.
+  - type: textarea
+    id: previous-application
+    attributes:
+      label: Existing application or approval links
+      description: Link applications in the general registry or other repositories so maintainers preserve decisions and avoid duplicate project counts.
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional information
+      description: Official social links or explicit absence, transaction fees, access restrictions, development limitations or pending assets.
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Before submitting
+      options:
+        - label: This application concerns actual Solana functionality, with mainnet and development environments clearly separated.
+          required: true
+        - label: I have linked public project, ownership, documentation and support information.
+          required: true
+        - label: I have labelled payment evidence and limitations honestly and excluded secrets or private data.
+          required: true
+        - label: I understand that approval scope and website publication are separate and no security or investment endorsement is implied.
+          required: true

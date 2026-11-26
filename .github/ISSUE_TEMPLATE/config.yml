@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Other networks and general x402 applications
+    url: https://github.com/X402blockchains/x402-registry/issues/new/choose
+    about: Apply here if your project does not support Solana.
+  - name: Update an existing Solana application
+    url: https://github.com/X402blockchains/x402-solana-registry/issues
+    about: Reply to the existing application instead of opening a duplicate.
